@@ -1,0 +1,72 @@
+TODOS LOS OPERADORES
+
+
+🔢 Aritméticos
++
+-
+*
+/
+%
+**
+// 
+
+⚖️ Comparación
+==
+!=
+> 
+<
+>=
+<=
+
+🧠 Lógicos
+and
+or
+not
+
+📦 Asignación
+=
++=
+-=
+*=
+/=
+%=
+**=
+//=
+
+🔍 Pertenencia
+in
+not in
+
+🧬 Identidad
+is
+is not
+Para la semana que viene, van a buscar  Metodos Update y pop
+
+En Python, los métodos update y pop se usan principalmente con estructuras como diccionarios (dict) y también con conjuntos (set) o listas (en el caso de pop).
+
+🔹 update()
+
+Sirve para agregar o modificar varios valores a la vez en un diccionario.
+
+📌 Qué hace:
+
+Si la clave existe, la actualiza (edad)
+Si la clave no existe, la agrega (ciudad)
+
+🔹 pop()
+
+Sirve para eliminar un elemento y devolverlo.
+
+📌 Qué hace:
+
+Elimina la clave que le pasás
+Devuelve su valor
+
+📌 En listas:
+
+pop(indice) elimina ese elemento
+Si no le pasás índice, elimina el último
+
+🧠 Resumen rápido:
+update() → agrega o modifica datos (diccionarios)
+pop() → elimina y devuelve un elemento
